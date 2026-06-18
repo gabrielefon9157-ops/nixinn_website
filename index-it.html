@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nixinn — Innovazione tecnologica per semplificare la gestione aziendale</title>
+    <meta name="description" content="Nixinn è una startup tecnologica che unisce modelli organizzativi moderni e software avanzati (FP&A Avanzato, ERP potenziato dall'AI, BPMS aumentato dall'AI) per ottimizzare la gestione aziendale.">
+    <!-- Google Fonts: Montserrat per una tipografia coerente con il logo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Indicatore di avanzamento scroll -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-link" aria-label="Nixinn Home">
+                <img src="assets/Logo vettoriale colorato.svg" alt="Nixinn Logo" class="logo-img" width="130" height="45">
+            </a>
+            <nav class="nav" aria-label="Navigazione principale">
+                <a href="#we-do" class="nav-link">Cosa facciamo</a>
+                <a href="#we-are" class="nav-link">Chi siamo</a>
+                <a href="#we-care" class="nav-link">Valori</a>
+                <div class="lang-switch" role="group" aria-label="Selettore lingua">
+                    <a href="index.html" class="lang-option">EN</a>
+                    <a href="index-it.html" class="lang-option active" aria-current="true">IT</a>
+                </div>
+                <a href="#contact" class="nav-cta">Contattaci</a>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Apri/Chiudi menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Drawer di navigazione mobile -->
+    <div class="mobile-drawer" aria-hidden="true">
+        <nav class="mobile-nav">
+            <a href="#we-do" class="mobile-link">Cosa facciamo</a>
+            <a href="#we-are" class="mobile-link">Chi siamo</a>
+            <a href="#we-care" class="mobile-link">Valori</a>
+            <a href="#contact" class="mobile-cta">Contattaci</a>
+            <div class="lang-switch lang-switch-mobile" role="group" aria-label="Selettore lingua">
+                <a href="index.html" class="lang-option">EN</a>
+                <a href="index-it.html" class="lang-option active" aria-current="true">IT</a>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <canvas class="hero-neural" aria-hidden="true"></canvas>
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="eyebrow-accent" data-reveal="up">New Impulse for Innovation</span>
+                    <h1 class="hero-title" data-reveal="up" data-reveal-delay="90">Innovazione tecnologica per semplificare la gestione aziendale</h1>
+                    <p class="hero-description" data-reveal="up" data-reveal-delay="180">
+                        Nixinn è una startup tecnologica con un approccio innovativo all'ottimizzazione dei processi di gestione e controllo aziendale. Offriamo servizi ad alto valore aggiunto integrando modelli organizzativi moderni, supportati dalle più avanzate tecnologie software.
+                    </p>
+                    <div class="hero-actions" data-reveal="up" data-reveal-delay="270">
+                        <a href="#contact" class="btn btn-primary">Contattaci oggi</a>
+                        <a href="#we-do" class="btn btn-secondary">Scopri di più</a>
+                    </div>
+                </div>
+                <div class="hero-illustration" data-reveal="right" data-reveal-delay="200">
+                    <!-- Elemento grafico di brand, elegante e interattivo (niente ombre/box) -->
+                    <div class="brand-visual-list">
+                        <div class="list-header">
+                            <span class="list-dot"></span>
+                            <span class="list-title-text">Hub Gestionale Nixinn</span>
+                        </div>
+                        <div class="visual-rows">
+                            <div class="visual-row active" data-target="fpa">
+                                <div class="row-label">FP&A Avanzato</div>
+                                <div class="row-indicator"><span class="indicator-bar" style="width: 85%"></span></div>
+                            </div>
+                            <div class="visual-row" data-target="erp">
+                                <div class="row-label">ERP potenziato dall'AI</div>
+                                <div class="row-indicator"><span class="indicator-bar" style="width: 70%"></span></div>
+                            </div>
+                            <div class="visual-row" data-target="bpms">
+                                <div class="row-label">BPMS aumentato dall'AI</div>
+                                <div class="row-indicator"><span class="indicator-bar" style="width: 90%"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fascia statistiche -->
+        <section class="stats-strip">
+            <div class="container stats-grid" data-stagger="120">
+                <div class="stat-item" data-reveal="up">
+                    <span class="stat-num" data-count="20" data-suffix="+">0</span>
+                    <span class="stat-label">Anni di esperienza manageriale combinata</span>
+                </div>
+                <div class="stat-item" data-reveal="up">
+                    <span class="stat-num" data-count="3">0</span>
+                    <span class="stat-label">Aree tecnologiche integrate</span>
+                </div>
+                <div class="stat-item" data-reveal="up">
+                    <span class="stat-num" data-count="6">0</span>
+                    <span class="stat-label">Valori fondamentali che guidano il nostro lavoro</span>
+                </div>
+                <div class="stat-item" data-reveal="up">
+                    <span class="stat-num" data-count="100" data-suffix="%">0</span>
+                    <span class="stat-label">Approccio human-in-the-loop</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner con domanda -->
+        <section class="banner-section">
+            <div class="banner-bg" aria-hidden="true">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80" alt="" loading="lazy" onerror="this.classList.add('img-failed')">
+            </div>
+            <div class="container banner-container">
+                <h2 class="banner-heading" data-reveal="up">Sai con precisione in quale direzione sta andando la tua azienda?</h2>
+                <p class="banner-text" data-reveal="up" data-reveal-delay="120">È il momento di riprendere il controllo. Scopri come le nostre soluzioni innovative possono aiutarti a prendere decisioni più chiare, rapide ed efficaci.</p>
+                <div data-reveal="up" data-reveal-delay="220">
+                    <a href="#we-do" class="btn btn-accent">Esplora le nostre aree</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione "Cosa facciamo" -->
+        <section id="we-do" class="we-do-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle" data-reveal="up">Cosa facciamo</span>
+                    <h2 class="section-title" data-reveal="up" data-reveal-delay="90">Le aree che copriamo</h2>
+                </div>
+
+                <!-- Card immagine delle soluzioni -->
+                <div class="solutions-grid" data-stagger="140">
+                    <article class="solution-item" data-reveal="up">
+                        <div class="solution-media">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="Dashboard di pianificazione finanziaria con grafici e previsioni" loading="lazy" onerror="this.classList.add('img-failed')">
+                            <span class="media-index">01</span>
+                        </div>
+                        <div class="solution-body">
+                            <h3 class="solution-item-title">FP&A Avanzato</h3>
+                            <p class="solution-item-text">Financial Planning & Analysis che ottimizza budgeting, forecasting e scenario planning per guidare l'azienda in modo dinamico.</p>
+                        </div>
+                    </article>
+                    <article class="solution-item" data-reveal="up">
+                        <div class="solution-media">
+                            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Primo piano di un circuito stampato, simbolo del software aziendale potenziato dall'AI" loading="lazy" onerror="this.classList.add('img-failed')">
+                            <span class="media-index">02</span>
+                        </div>
+                        <div class="solution-body">
+                            <h3 class="solution-item-title">ERP potenziato dall'AI</h3>
+                            <p class="solution-item-text">Enterprise Resource Planning integrato con l'intelligenza artificiale, per operazioni più snelle, rapide ed efficienti.</p>
+                        </div>
+                    </article>
+                    <article class="solution-item" data-reveal="up">
+                        <div class="solution-media">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Team che collabora attorno a un tavolo per mappare i processi aziendali" loading="lazy" onerror="this.classList.add('img-failed')">
+                            <span class="media-index">03</span>
+                        </div>
+                        <div class="solution-body">
+                            <h3 class="solution-item-title">BPMS aumentato dall'AI</h3>
+                            <p class="solution-item-text">Business Process Management System che orchestrano e automatizzano i flussi di lavoro end-to-end con modelli decisionali intelligenti.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Tab dei servizi -->
+                <div class="services-container" data-reveal="up">
+                    <h3 class="services-main-title">I nostri pilastri operativi</h3>
+                    <div class="tabs-nav" role="tablist">
+                        <button class="tab-btn active" id="tab-consulting" role="tab" aria-selected="true" aria-controls="panel-consulting">Consulenza Strategica</button>
+                        <button class="tab-btn" id="tab-tech" role="tab" aria-selected="false" aria-controls="panel-tech">Progettazione Tecnologica</button>
+                        <button class="tab-btn" id="tab-audit" role="tab" aria-selected="false" aria-controls="panel-audit">Audit e Ricerca</button>
+                    </div>
+
+                    <div class="tab-content">
+                        <!-- Tab 1: Consulenza -->
+                        <div class="tab-panel active" id="panel-consulting" role="tabpanel" aria-labelledby="tab-consulting">
+                            <h4 class="panel-title">Consulenza Strategica e Innovazione Operativa</h4>
+                            <p class="panel-desc">Aiutiamo ad analizzare, riprogettare e ottimizzare i processi aziendali. Le nostre soluzioni migliorano efficienza, sostenibilità e performance, favorendo la collaborazione tra persone e tecnologie avanzate.</p>
+                            <a href="#contact" class="btn btn-primary btn-sm">Contattaci oggi</a>
+                        </div>
+
+                        <!-- Tab 2: Tecnologia -->
+                        <div class="tab-panel" id="panel-tech" role="tabpanel" aria-labelledby="tab-tech" hidden>
+                            <h4 class="panel-title">Progettazione e Integrazione Tecnologica Avanzata</h4>
+                            <p class="panel-desc">Progettiamo soluzioni tecnologiche avanzate e intuitive che integrano intelligenza artificiale e interazioni uomo–macchina per migliorare l'efficienza operativa e valorizzare le persone.</p>
+                            <a href="#contact" class="btn btn-primary btn-sm">Contattaci oggi</a>
+                        </div>
+
+                        <!-- Tab 3: Audit -->
+                        <div class="tab-panel" id="panel-audit" role="tabpanel" aria-labelledby="tab-audit" hidden>
+                            <h4 class="panel-title">Audit, Formazione e Ricerca</h4>
+                            <p class="panel-desc">Conduciamo audit mirati e offriamo formazione per garantire qualità, efficienza e innovazione continua, collaborando con istituti di ricerca per promuovere l'adozione di nuove tecnologie nelle aziende.</p>
+                            <a href="#contact" class="btn btn-primary btn-sm">Contattaci oggi</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione "Chi siamo" -->
+        <section id="we-are" class="we-are-section">
+            <div class="container split-container">
+                <div class="split-content">
+                    <span class="section-subtitle" data-reveal="up">Chi siamo</span>
+                    <h2 class="section-title" data-reveal="up" data-reveal-delay="80">La nostra storia</h2>
+                    <p class="we-are-text" data-reveal="up" data-reveal-delay="140">
+                        NIXINN nasce dai vent'anni di esperienza nella gestione aziendale dei fondatori, uniti a una visione orientata al futuro.
+                    </p>
+                    <p class="we-are-text font-accent" data-reveal="up" data-reveal-delay="200">
+                        Ci distinguiamo per il nostro approccio strategico, che combina innovazione tecnologica e ottimizzazione dei processi aziendali per offrire soluzioni efficaci.
+                    </p>
+                    <div class="mission-vision-grid" data-stagger="140">
+                        <div class="mv-block" data-reveal="up">
+                            <h4 class="mv-title">Visione</h4>
+                            <p class="mv-desc">Essere il partner di riferimento per le aziende nei loro processi di trasformazione e innovazione, integrando diversità, esperienza e giovani talenti. Costruiamo un futuro in cui persone e tecnologie collaborano per creare organizzazioni resilienti, sostenibili e di successo.</p>
+                        </div>
+                        <div class="mv-block" data-reveal="up">
+                            <h4 class="mv-title">Missione</h4>
+                            <p class="mv-desc">Supportiamo le aziende nel raggiungimento dei loro obiettivi attraverso servizi innovativi e tecnologie avanzate, con un approccio centrato sulle persone. Promuoviamo il change management, abbracciando diversità e inclusione, unendo esperienza e talento.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="split-visual-side">
+                    <!-- Colonna "Perché scegliere" -->
+                    <div class="why-choose-column" data-reveal="left" data-reveal-delay="120">
+                        <div class="wc-media">
+                            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80" alt="Il team Nixinn collabora in un ufficio moderno" loading="lazy" onerror="this.classList.add('img-failed')">
+                        </div>
+                        <h3 class="wc-title">Perché scegliere NIXINN?</h3>
+                        <p class="wc-subtitle">Innovazione, Strategia e Risultati Concreti</p>
+                        <p class="wc-desc">Scegliere NIXINN significa affidarsi a un team che unisce competenza ed esperienza a un approccio proattivo all'innovazione. Trasformiamo le sfide aziendali in opportunità di crescita, offrendo soluzioni su misura e supporto continuo.</p>
+
+                        <div class="goal-highlight">
+                            <h4 class="goal-title">Il nostro obiettivo</h4>
+                            <p class="goal-desc">Il nostro obiettivo è garantire che ogni azienda che utilizza i nostri servizi ottenga benefici misurabili e un significativo miglioramento operativo. Grazie all'uso di tecnologie all'avanguardia e a un approccio human-in-the-loop, aiutiamo le imprese a trasformare le sfide in opportunità.</p>
+                        </div>
+                        <a href="#contact" class="btn btn-primary">Contattaci oggi</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione "Valori" -->
+        <section id="we-care" class="we-care-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle" data-reveal="up">I nostri valori</span>
+                    <h2 class="section-title" data-reveal="up" data-reveal-delay="90">I valori di Nixinn si fondano su sei pilastri fondamentali</h2>
+                </div>
+
+                <!-- Griglia dei valori -->
+                <div class="values-grid" data-stagger="100">
+                    <!-- Valore 1 -->
+                    <div class="value-item" data-reveal="up">
+                        <div class="value-num">01</div>
+                        <h4 class="value-item-title">Apprendimento Continuo</h4>
+                        <p class="value-item-desc">Investiamo nello sviluppo delle competenze per affrontare le sfide future.</p>
+                    </div>
+                    <!-- Valore 2 -->
+                    <div class="value-item" data-reveal="up">
+                        <div class="value-num">02</div>
+                        <h4 class="value-item-title">Ricerca Continua</h4>
+                        <p class="value-item-desc">Sviluppiamo soluzioni all'avanguardia che favoriscono il miglioramento aziendale.</p>
+                    </div>
+                    <!-- Valore 3 -->
+                    <div class="value-item" data-reveal="up">
+                        <div class="value-num">03</div>
+                        <h4 class="value-item-title">Attenzione alle Persone</h4>
+                        <p class="value-item-desc">Mettiamo l'interazione umana al centro delle nostre soluzioni.</p>
+                    </div>
+                    <!-- Valore 4 -->
+                    <div class="value-item" data-reveal="up">
+                        <div class="value-num">04</div>
+                        <h4 class="value-item-title">Il Cliente al Primo Posto</h4>
+                        <p class="value-item-desc">Le esigenze dei nostri clienti guidano ogni nostra decisione strategica.</p>
+                    </div>
+                    <!-- Valore 5 -->
+                    <div class="value-item" data-reveal="up">
+                        <div class="value-num">05</div>
+                        <h4 class="value-item-title">Diversità e Inclusione</h4>
+                        <p class="value-item-desc">Promuoviamo ambienti di lavoro equi e innovativi.</p>
+                    </div>
+                    <!-- Valore 6 -->
+                    <div class="value-item" data-reveal="up">
+                        <div class="value-num">06</div>
+                        <h4 class="value-item-title">Senso di Responsabilità</h4>
+                        <p class="value-item-desc">Condividiamo gli obiettivi dei nostri clienti con dedizione e responsabilità.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione Partner -->
+        <section class="partners-section">
+            <div class="container">
+                <p class="partners-label" data-reveal="up">I nostri partner</p>
+                <div class="partners-row" data-stagger="90">
+                    <img src="assets/erp_selection.webp" alt="ERP Selection" class="partner-logo" height="32" data-reveal="up">
+                    <img src="assets/assintel.webp" alt="Assintel" class="partner-logo" height="32" data-reveal="up">
+                    <img src="assets/tedx_modena.webp" alt="TEDx Modena" class="partner-logo" height="32" data-reveal="up">
+                    <img src="assets/andaf.webp" alt="ANDAF" class="partner-logo" height="32" data-reveal="up">
+                    <img src="assets/unimore.webp" alt="Unimore" class="partner-logo" height="32" data-reveal="up">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione Contatti -->
+        <section id="contact" class="contact-section">
+            <div class="container split-container">
+                <div class="contact-info-side">
+                    <span class="section-subtitle" data-reveal="up">Mettiti in contatto</span>
+                    <h2 class="section-title" data-reveal="up" data-reveal-delay="80">Contattaci per una consulenza personalizzata!</h2>
+                    <p class="contact-sub" data-reveal="up" data-reveal-delay="140">Siamo qui per aiutarti a raggiungere i tuoi obiettivi aziendali. Contattaci per scoprire come possiamo supportarti con soluzioni su misura e innovative!</p>
+
+                    <div class="contact-details" data-reveal="up" data-reveal-delay="200">
+                        <div class="detail-row">
+                            <span class="detail-label">Email</span>
+                            <a href="mailto:info@nixinn.com" class="detail-val">info@nixinn.com</a>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Sede</span>
+                            <span class="detail-val">Via Nuova Ponente 13, Carpi (MO) 41012</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links" data-reveal="up" data-reveal-delay="260">
+                        <a href="https://www.facebook.com/profile.php?id=61574578289094" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Seguici su Facebook" title="Seguici su Facebook">
+                            <svg viewBox="0 0 320 512" aria-hidden="true" focusable="false"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/company/nixinn/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Collegati con noi su LinkedIn" title="Collegati con noi su LinkedIn">
+                            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94.07 0 111.38 61.9 111.38 142.3V448z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-side" data-reveal="right" data-reveal-delay="120">
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nome</label>
+                                <input type="text" id="name" name="name" required placeholder="Inserisci il nome">
+                            </div>
+                            <div class="form-group">
+                                <label for="surname">Cognome</label>
+                                <input type="text" id="surname" name="surname" required placeholder="Inserisci il cognome">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="Inserisci l'indirizzo email">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Numero di telefono</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Inserisci il numero di telefono">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Messaggio</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Scrivi il tuo messaggio..."></textarea>
+                        </div>
+
+                        <div class="form-group consent-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="consent" required>
+                                <span class="checkmark"></span>
+                                <span class="consent-text">Acconsento all'utilizzo dei miei dati come espressamente indicato nella privacy policy.</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Invia messaggio</button>
+                        <p class="form-feedback" id="form-feedback" aria-live="polite" hidden></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <img src="assets/Logo con dati aziendali (bianco).png" alt="Nixinn" class="footer-logo-img" width="160" height="52">
+                <p class="footer-tagline">Innovazione tecnologica per semplificare la gestione aziendale.</p>
+            </div>
+            <div class="footer-links">
+                <span class="footer-links-title">Link utili</span>
+                <a href="#we-do" class="footer-link">Cosa facciamo</a>
+                <a href="#we-are" class="footer-link">Chi siamo</a>
+                <a href="#we-care" class="footer-link">Valori</a>
+                <a href="#contact" class="footer-link">Contattaci</a>
+            </div>
+            <div class="footer-legal">
+                <span class="footer-links-title">Note legali</span>
+                <a href="#" class="footer-link">Privacy policy</a>
+                <a href="#" class="footer-link">Cookie policy</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p class="footer-copyright">
+                Tutti i diritti riservati © 2025 Nixinn S.r.l. – Sede legale: Via Lenin 39, Carpi (MO) 41012 – Codice Fiscale: 04182690364 P. IVA 04182690364 – N. Registro Imprese: MO – 449720 – Capitale Sociale: €100.000
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<!--
+  =========================================================================
+  TEMPLATE — Sito vetrina one-page "clean & elegant"
+  Sostituisci i segnaposto {{...}}. Aggiungi/togli sezioni mantenendo gli
+  attributi data-reveal / data-stagger. Vedi SOP_SITO_VETRINA.md.
+  =========================================================================
+-->
+<html lang="{{LANG}}"><!-- es. "it" o "en" -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{BRAND_NAME}} — {{TAGLINE}}</title>
+    <meta name="description" content="{{META_DESCRIPTION}}">
+    <!-- Font: cambia la famiglia se vuoi (poi aggiorna --font in template.css) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="template.css">
+</head>
+<body>
+
+    <!-- Barra di avanzamento scroll -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-link" aria-label="{{BRAND_NAME}} Home">
+                <img src="assets/{{LOGO_FILE}}" alt="{{BRAND_NAME}} Logo" class="logo-img" width="130" height="45">
+            </a>
+            <nav class="nav" aria-label="Main Navigation">
+                <a href="#section-1" class="nav-link">{{NAV_1}}</a>
+                <a href="#section-2" class="nav-link">{{NAV_2}}</a>
+                <a href="#section-3" class="nav-link">{{NAV_3}}</a>
+                <!-- Toggle lingua (opzionale): collega a 2 pagine, es. index.html / index-it.html -->
+                <div class="lang-switch" role="group" aria-label="Language switcher">
+                    <a href="index.html" class="lang-option active" aria-current="true">{{LANG_1}}</a>
+                    <a href="{{LANG_2_PAGE}}" class="lang-option">{{LANG_2}}</a>
+                </div>
+                <a href="#contact" class="nav-cta">{{NAV_CTA}}</a>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-drawer" aria-hidden="true">
+        <nav class="mobile-nav">
+            <a href="#section-1" class="mobile-link">{{NAV_1}}</a>
+            <a href="#section-2" class="mobile-link">{{NAV_2}}</a>
+            <a href="#section-3" class="mobile-link">{{NAV_3}}</a>
+            <a href="#contact" class="mobile-cta">{{NAV_CTA}}</a>
+            <div class="lang-switch lang-switch-mobile" role="group" aria-label="Language switcher">
+                <a href="index.html" class="lang-option active" aria-current="true">{{LANG_1}}</a>
+                <a href="{{LANG_2_PAGE}}" class="lang-option">{{LANG_2}}</a>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <!-- ===================== HERO ===================== -->
+        <section class="hero-section">
+            <!-- Rete neurale animata (disegnata su canvas da template.js), mascherata in CSS -->
+            <canvas class="hero-neural" aria-hidden="true"></canvas>
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="eyebrow-accent" data-reveal="up">{{HERO_EYEBROW}}</span>
+                    <h1 class="hero-title" data-reveal="up" data-reveal-delay="90">{{HERO_TITLE}}</h1>
+                    <p class="hero-description" data-reveal="up" data-reveal-delay="180">{{HERO_DESCRIPTION}}</p>
+                    <div class="hero-actions" data-reveal="up" data-reveal-delay="270">
+                        <a href="#contact" class="btn btn-primary">{{HERO_CTA_PRIMARY}}</a>
+                        <a href="#section-1" class="btn btn-secondary">{{HERO_CTA_SECONDARY}}</a>
+                    </div>
+                </div>
+                <!-- Visual grafico hero (nessuna immagine). In alternativa metti un'immagine. -->
+                <div class="hero-illustration" data-reveal="right" data-reveal-delay="200">
+                    <div class="brand-visual-list">
+                        <div class="list-header">
+                            <span class="list-dot"></span>
+                            <span class="list-title-text">{{HERO_VISUAL_TITLE}}</span>
+                        </div>
+                        <div class="visual-rows">
+                            <div class="visual-row active"><div class="row-label">{{ITEM_1}}</div><div class="row-indicator"><span class="indicator-bar" style="width: 85%"></span></div></div>
+                            <div class="visual-row"><div class="row-label">{{ITEM_2}}</div><div class="row-indicator"><span class="indicator-bar" style="width: 70%"></span></div></div>
+                            <div class="visual-row"><div class="row-label">{{ITEM_3}}</div><div class="row-indicator"><span class="indicator-bar" style="width: 90%"></span></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== STATS STRIP ===================== -->
+        <!-- Usa SOLO numeri veri/derivabili. data-suffix opzionale (+, %, K...). -->
+        <section class="stats-strip">
+            <div class="container stats-grid" data-stagger="120">
+                <div class="stat-item" data-reveal="up"><span class="stat-num" data-count="{{N1}}" data-suffix="{{S1}}">0</span><span class="stat-label">{{STAT_LABEL_1}}</span></div>
+                <div class="stat-item" data-reveal="up"><span class="stat-num" data-count="{{N2}}" data-suffix="{{S2}}">0</span><span class="stat-label">{{STAT_LABEL_2}}</span></div>
+                <div class="stat-item" data-reveal="up"><span class="stat-num" data-count="{{N3}}" data-suffix="{{S3}}">0</span><span class="stat-label">{{STAT_LABEL_3}}</span></div>
+                <div class="stat-item" data-reveal="up"><span class="stat-num" data-count="{{N4}}" data-suffix="{{S4}}">0</span><span class="stat-label">{{STAT_LABEL_4}}</span></div>
+            </div>
+        </section>
+
+        <!-- ===================== BANNER ===================== -->
+        <section class="banner-section">
+            <div class="banner-bg" aria-hidden="true">
+                <img src="{{BANNER_IMG_URL}}" alt="" loading="lazy" onerror="this.classList.add('img-failed')">
+            </div>
+            <div class="container banner-container">
+                <h2 class="banner-heading" data-reveal="up">{{BANNER_HEADING}}</h2>
+                <p class="banner-text" data-reveal="up" data-reveal-delay="120">{{BANNER_TEXT}}</p>
+                <div data-reveal="up" data-reveal-delay="220"><a href="#section-1" class="btn btn-accent">{{BANNER_CTA}}</a></div>
+            </div>
+        </section>
+
+        <!-- ===================== SECTION 1: "WHAT WE DO" ===================== -->
+        <section id="section-1" class="we-do-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle" data-reveal="up">{{S1_EYEBROW}}</span>
+                    <h2 class="section-title" data-reveal="up" data-reveal-delay="90">{{S1_TITLE}}</h2>
+                </div>
+
+                <!-- Card immagine (ripeti l'article per ogni voce) -->
+                <div class="solutions-grid" data-stagger="140">
+                    <article class="solution-item" data-reveal="up">
+                        <div class="solution-media"><img src="{{CARD1_IMG}}" alt="{{CARD1_ALT}}" loading="lazy" onerror="this.classList.add('img-failed')"><span class="media-index">01</span></div>
+                        <div class="solution-body"><h3 class="solution-item-title">{{CARD1_TITLE}}</h3><p class="solution-item-text">{{CARD1_TEXT}}</p></div>
+                    </article>
+                    <article class="solution-item" data-reveal="up">
+                        <div class="solution-media"><img src="{{CARD2_IMG}}" alt="{{CARD2_ALT}}" loading="lazy" onerror="this.classList.add('img-failed')"><span class="media-index">02</span></div>
+                        <div class="solution-body"><h3 class="solution-item-title">{{CARD2_TITLE}}</h3><p class="solution-item-text">{{CARD2_TEXT}}</p></div>
+                    </article>
+                    <article class="solution-item" data-reveal="up">
+                        <div class="solution-media"><img src="{{CARD3_IMG}}" alt="{{CARD3_ALT}}" loading="lazy" onerror="this.classList.add('img-failed')"><span class="media-index">03</span></div>
+                        <div class="solution-body"><h3 class="solution-item-title">{{CARD3_TITLE}}</h3><p class="solution-item-text">{{CARD3_TEXT}}</p></div>
+                    </article>
+                </div>
+
+                <!-- Tabs (opzionale) -->
+                <div class="services-container" data-reveal="up">
+                    <h3 class="services-main-title">{{TABS_TITLE}}</h3>
+                    <div class="tabs-nav" role="tablist">
+                        <button class="tab-btn active" id="tab-1" role="tab" aria-selected="true" aria-controls="panel-1">{{TAB_1}}</button>
+                        <button class="tab-btn" id="tab-2" role="tab" aria-selected="false" aria-controls="panel-2">{{TAB_2}}</button>
+                        <button class="tab-btn" id="tab-3" role="tab" aria-selected="false" aria-controls="panel-3">{{TAB_3}}</button>
+                    </div>
+                    <div class="tab-content">
+                        <div class="tab-panel active" id="panel-1" role="tabpanel" aria-labelledby="tab-1"><h4 class="panel-title">{{PANEL_1_TITLE}}</h4><p class="panel-desc">{{PANEL_1_TEXT}}</p><a href="#contact" class="btn btn-primary btn-sm">{{NAV_CTA}}</a></div>
+                        <div class="tab-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden><h4 class="panel-title">{{PANEL_2_TITLE}}</h4><p class="panel-desc">{{PANEL_2_TEXT}}</p><a href="#contact" class="btn btn-primary btn-sm">{{NAV_CTA}}</a></div>
+                        <div class="tab-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden><h4 class="panel-title">{{PANEL_3_TITLE}}</h4><p class="panel-desc">{{PANEL_3_TEXT}}</p><a href="#contact" class="btn btn-primary btn-sm">{{NAV_CTA}}</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SECTION 2: "WHO WE ARE" ===================== -->
+        <section id="section-2" class="we-are-section">
+            <div class="container split-container">
+                <div class="split-content">
+                    <span class="section-subtitle" data-reveal="up">{{S2_EYEBROW}}</span>
+                    <h2 class="section-title" data-reveal="up" data-reveal-delay="80">{{S2_TITLE}}</h2>
+                    <p class="we-are-text" data-reveal="up" data-reveal-delay="140">{{S2_TEXT_1}}</p>
+                    <p class="we-are-text font-accent" data-reveal="up" data-reveal-delay="200">{{S2_TEXT_2}}</p>
+                    <div class="mission-vision-grid" data-stagger="140">
+                        <div class="mv-block" data-reveal="up"><h4 class="mv-title">{{MV1_TITLE}}</h4><p class="mv-desc">{{MV1_TEXT}}</p></div>
+                        <div class="mv-block" data-reveal="up"><h4 class="mv-title">{{MV2_TITLE}}</h4><p class="mv-desc">{{MV2_TEXT}}</p></div>
+                    </div>
+                </div>
+                <div class="split-visual-side">
+                    <div class="why-choose-column" data-reveal="left" data-reveal-delay="120">
+                        <div class="wc-media"><img src="{{WC_IMG}}" alt="{{WC_ALT}}" loading="lazy" onerror="this.classList.add('img-failed')"></div>
+                        <h3 class="wc-title">{{WC_TITLE}}</h3>
+                        <p class="wc-subtitle">{{WC_SUBTITLE}}</p>
+                        <p class="wc-desc">{{WC_TEXT}}</p>
+                        <div class="goal-highlight"><h4 class="goal-title">{{GOAL_TITLE}}</h4><p class="goal-desc">{{GOAL_TEXT}}</p></div>
+                        <a href="#contact" class="btn btn-primary">{{NAV_CTA}}</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SECTION 3: "VALUES" ===================== -->
+        <section id="section-3" class="we-care-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle" data-reveal="up">{{S3_EYEBROW}}</span>
+                    <h2 class="section-title" data-reveal="up" data-reveal-delay="90">{{S3_TITLE}}</h2>
+                </div>
+                <div class="values-grid" data-stagger="100">
+                    <div class="value-item" data-reveal="up"><div class="value-num">01</div><h4 class="value-item-title">{{VALUE_1_TITLE}}</h4><p class="value-item-desc">{{VALUE_1_TEXT}}</p></div>
+                    <div class="value-item" data-reveal="up"><div class="value-num">02</div><h4 class="value-item-title">{{VALUE_2_TITLE}}</h4><p class="value-item-desc">{{VALUE_2_TEXT}}</p></div>
+                    <div class="value-item" data-reveal="up"><div class="value-num">03</div><h4 class="value-item-title">{{VALUE_3_TITLE}}</h4><p class="value-item-desc">{{VALUE_3_TEXT}}</p></div>
+                    <div class="value-item" data-reveal="up"><div class="value-num">04</div><h4 class="value-item-title">{{VALUE_4_TITLE}}</h4><p class="value-item-desc">{{VALUE_4_TEXT}}</p></div>
+                    <div class="value-item" data-reveal="up"><div class="value-num">05</div><h4 class="value-item-title">{{VALUE_5_TITLE}}</h4><p class="value-item-desc">{{VALUE_5_TEXT}}</p></div>
+                    <div class="value-item" data-reveal="up"><div class="value-num">06</div><h4 class="value-item-title">{{VALUE_6_TITLE}}</h4><p class="value-item-desc">{{VALUE_6_TEXT}}</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PARTNERS (opzionale) ===================== -->
+        <section class="partners-section">
+            <div class="container">
+                <p class="partners-label" data-reveal="up">{{PARTNERS_LABEL}}</p>
+                <div class="partners-row" data-stagger="90">
+                    <img src="assets/{{PARTNER_1}}" alt="{{PARTNER_1_NAME}}" class="partner-logo" height="32" data-reveal="up">
+                    <img src="assets/{{PARTNER_2}}" alt="{{PARTNER_2_NAME}}" class="partner-logo" height="32" data-reveal="up">
+                    <img src="assets/{{PARTNER_3}}" alt="{{PARTNER_3_NAME}}" class="partner-logo" height="32" data-reveal="up">
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section id="contact" class="contact-section">
+            <div class="container split-container">
+                <div class="contact-info-side">
+                    <span class="section-subtitle" data-reveal="up">{{CONTACT_EYEBROW}}</span>
+                    <h2 class="section-title" data-reveal="up" data-reveal-delay="80">{{CONTACT_TITLE}}</h2>
+                    <p class="contact-sub" data-reveal="up" data-reveal-delay="140">{{CONTACT_SUB}}</p>
+                    <div class="contact-details" data-reveal="up" data-reveal-delay="200">
+                        <div class="detail-row"><span class="detail-label">Email</span><a href="mailto:{{EMAIL}}" class="detail-val">{{EMAIL}}</a></div>
+                        <div class="detail-row"><span class="detail-label">Office</span><span class="detail-val">{{ADDRESS}}</span></div>
+                    </div>
+                    <!-- Social: icone SVG inline (nessuna dipendenza). Sostituisci gli href. -->
+                    <div class="social-links" data-reveal="up" data-reveal-delay="260">
+                        <a href="{{FACEBOOK_URL}}" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                            <svg viewBox="0 0 320 512" aria-hidden="true" focusable="false"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+                        </a>
+                        <a href="{{LINKEDIN_URL}}" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94.07 0 111.38 61.9 111.38 142.3V448z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-side" data-reveal="right" data-reveal-delay="120">
+                    <!-- IMPORTANTE: collegare a un backend reale (action/fetch). Vedi template.js -->
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name" required placeholder="Enter name"></div>
+                            <div class="form-group"><label for="surname">Surname</label><input type="text" id="surname" name="surname" required placeholder="Enter surname"></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required placeholder="Enter email address"></div>
+                            <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="Enter phone number"></div>
+                        </div>
+                        <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="4" required placeholder="Write your message..."></textarea></div>
+                        <div class="form-group consent-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="consent" required>
+                                <span class="checkmark"></span>
+                                <span class="consent-text">{{CONSENT_TEXT}}</span>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">{{FORM_SUBMIT}}</button>
+                        <p class="form-feedback" id="form-feedback" aria-live="polite" hidden></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <img src="assets/{{FOOTER_LOGO_FILE}}" alt="{{BRAND_NAME}}" class="footer-logo-img" width="160" height="52">
+                <p class="footer-tagline">{{FOOTER_TAGLINE}}</p>
+            </div>
+            <div class="footer-links">
+                <span class="footer-links-title">{{FOOTER_LINKS_TITLE}}</span>
+                <a href="#section-1" class="footer-link">{{NAV_1}}</a>
+                <a href="#section-2" class="footer-link">{{NAV_2}}</a>
+                <a href="#section-3" class="footer-link">{{NAV_3}}</a>
+                <a href="#contact" class="footer-link">{{NAV_CTA}}</a>
+            </div>
+            <div class="footer-legal">
+                <span class="footer-links-title">Policy</span>
+                <a href="#" class="footer-link">Privacy policy</a>
+                <a href="#" class="footer-link">Cookie policy</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p class="footer-copyright">{{FOOTER_LEGAL}}</p>
+        </div>
+    </footer>
+
+    <script src="template.js"></script>
+</body>
+</html>

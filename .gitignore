@@ -1,0 +1,10 @@
+# Preview / screenshot artifacts
+_preview_*.png
+
+# OS / editor junk
+Thumbs.db
+.DS_Store
+desktop.ini
+*.tmp
+.vscode/
+.idea/
